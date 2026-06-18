@@ -1,0 +1,15 @@
+index:
+  name: "idx:guardrails"
+  prefix: "guardrail:"
+
+fields:
+  - name: prompt_text
+    type: text
+  - name: category
+    type: tag
+  - name: prompt_vector
+    type: vector
+    attrs:
+      dims: 384
+      distance_metric: cosine
+      algorithm: flat
